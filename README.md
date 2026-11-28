@@ -20,6 +20,7 @@ A curated list of tools for conlangers. Every link was checked when it was added
 
 - [Gleb](https://gleb.000024.org/) - Random phonology generator that outputs an inventory, syllable structure, allophony rules and sample words. Web. Free, [open source](https://github.com/alexfink/random_language).
 - [IPA Charts with Audio](https://jbdowse.com/ipa/) - Large clickable IPA charts with a recording of every sound by a single speaker. Web. Free.
+- [IPA Reader](https://ipa-reader.com/) - Reads IPA transcriptions aloud through Amazon Polly text-to-speech, limited to the sounds Polly supports. Web. Free.
 - [TypeIt IPA keyboard](https://ipa.typeit.org/full/) - Online keyboard for typing IPA symbols by clicking or with Alt-key shortcuts. Web. Freemium.
 
 ## Word generators
@@ -53,6 +54,7 @@ A curated list of tools for conlangers. Every link was checked when it was added
 
 ## Writing systems and fonts
 
+- [Birdfont](https://birdfont.org/) - Font editor for drawing glyphs and exporting TTF, OTF and SVG fonts, with fewer tools than FontForge. Desktop. Free, [open source](https://github.com/johanmattssonm/birdfont); paid versions for commercial fonts.
 - [Conscripter](https://dougrich.github.io/conscripter/) - Turns SVG glyphs and substitution rules into an OpenType font for a conlang script. Web. Free, [open source](https://github.com/dougrich/conscripter).
 - [FontForge](https://fontforge.org/en-US/) - Font editor for drawing glyphs and building full fonts, including for invented scripts. Desktop. Free, [open source](https://github.com/fontforge/fontforge).
 
