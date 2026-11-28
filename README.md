@@ -35,7 +35,6 @@ A curated list of tools for conlangers. Every link was checked when it was added
 - [ASCA](https://asca.girv.dev) - Sound change applier with built-in distinctive features, syllables, stress and tone. Web and command line. Free, [open source](https://github.com/Girv98/asca-rust).
 - [Brassica](https://bradrn.com/brassica/) - Sound change applier with multigraphs and phonetic features, plus a paradigm builder. Web and desktop. Free, [open source](https://github.com/bradrn/brassica).
 - [Leksical](https://leksical.com) - Sound change applier that shows what each rule did to every word, with rules as plain sentences or notation. Web. Free.
-- [Lemula](https://lemula.app) - Sound changes across named stages and branching families, with each word's history and a publishable dictionary. Web. Freemium.
 - [Lexurgy](https://www.lexurgy.com) - Sound change applier that runs ordered rules over a word list. Web and command line. Free, [open source](https://github.com/def-gthill/lexurgy).
 - [Nesca](https://neonnaut.neocities.org/nesca) - Sound change applier with a built-in IPA keyboard, a debug mode and old-to-new output. Web. Free, [open source](https://github.com/Neonnaut/the-conlangers-suite).
 - [SCA²](https://www.zompist.com/sca2.html) - Sound change applier with categories and rewrite rules, written by Mark Rosenfelder in 2012. Web. Free.
@@ -60,6 +59,7 @@ A curated list of tools for conlangers. Every link was checked when it was added
 ## All-in-one builders
 
 - [Euphonya](https://euphonya.com) - Guided generator that builds a language from answers about its speakers and world. Web, in English or French. Free during the beta.
+- [Lemula](https://lemula.app) - Language family builder with sound changes across stages, borrowings, paradigms, each word's history and a dictionary site. Web. Freemium.
 - [LingoCon](https://lingocon.com) - Studio for phonology, lexicon, grammar, scripts, paradigms and sound changes, with public language pages. Web. Free, [open source](https://github.com/alexcircuits/lingocon).
 - [Seshat Language Workshop](https://conlangcreator.com) - Conlang builder that starts from a clickable IPA chart and your own rules. Web, in pre-alpha. Phonology and writing are free.
 - [Vulgarlang](https://www.vulgarlang.com) - Generator that produces a fantasy language with IPA phonology, grammar and a dictionary from a few settings. Web. Freemium.
