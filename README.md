@@ -68,6 +68,8 @@ A curated list of tools for conlangers. Every link was checked when it was added
 
 ## References
 
+- [DatSemShift](https://datsemshift.ru/) - Database of 10,708 semantic shifts like "grasp" to "understand", with 52,772 examples of polysemy or meaning change from 2,453 languages. Web. Free.
+- [Grambank](https://grambank.clld.org/) - Database of 195 grammatical features coded for 2,467 language varieties, with a map for each feature. Web. Free, [open data](https://github.com/grambank/grambank).
 - [PHOIBLE](https://phoible.org/) - Database of 3,020 phoneme inventories from 2,186 languages, searchable by language or by sound. Web. Free, [open data](https://github.com/cldf-datasets/phoible).
 - [Searchable Index Diachronica](https://chridd.nfshost.com/diachronica/) - Catalogue of attested sound changes from many languages, searchable by sound. Web. Free.
 - [WALS Online](https://wals.info/) - Atlas of structural features of the world's languages, with a map for each feature. Web. Free, [open data](https://github.com/cldf-datasets/wals).
